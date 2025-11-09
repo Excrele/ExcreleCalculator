@@ -1,0 +1,12 @@
+# This file tells Spigot about our plugin. It's like the ID card.
+name: ExcreleCalc
+version: 1.0
+main: com.excrele.ExcreleCalc
+author: Excrele
+api-version: 1.13  # Works on modern Spigot (1.13+)
+
+commands:
+  calc:
+    description: Calculate math expressions in-game!
+    usage: /calc <expression like 2+2 or sqrt(16)>
+    permission: excrelecalc.use  # Optional: Only ops can use by default.

@@ -1,0 +1,6 @@
+com\excrele\Scanner.class
+com\excrele\ExcreleCalc.class
+com\excrele\Parser.class
+com\excrele\TokenType.class
+com\excrele\CalcCommand.class
+com\excrele\ScannedToken.class
